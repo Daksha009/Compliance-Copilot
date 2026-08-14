@@ -1,0 +1,265 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg: #141218;
+  --surface: #1b1822;
+  --surface-2: #241f2d;
+  --surface-3: #312744;
+  --border: #46355f;
+  --accent: #7c3aed;
+  --accent-strong: #6d28d9;
+  --accent-soft: #a78bfa;
+  --text: #f5f3ff;
+  --muted: #b5acc9;
+  --font-sans: "Inter", "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  border-color: var(--border);
+}
+
+::selection {
+  background-color: var(--accent-strong);
+  color: var(--text);
+}
+
+.card {
+  @apply rounded-[1.75rem] border;
+  background-color: var(--surface);
+}
+
+.card-hover {
+  @apply transition-all duration-300 hover:-translate-y-1;
+}
+
+.card-hover:hover {
+  background-color: var(--surface-2);
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-4 py-2 text-sm font-medium transition-all duration-200;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border px-4 py-2 text-sm font-medium transition-all duration-200;
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-strong);
+  border-color: var(--accent-strong);
+}
+
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border px-4 py-2 text-sm font-medium transition-all duration-200;
+  background-color: var(--surface-2);
+  color: var(--text);
+}
+
+.btn-ghost:hover {
+  background-color: var(--surface-3);
+}
+
+.badge {
+  @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[0.68rem] font-semibold uppercase tracking-[0.16em];
+}
+
+.badge-high {
+  background-color: rgba(124, 58, 237, 0.26);
+  color: var(--text);
+}
+
+.badge-medium {
+  background-color: rgba(124, 58, 237, 0.18);
+  color: var(--text);
+}
+
+.badge-low {
+  background-color: rgba(124, 58, 237, 0.12);
+  color: #ddd6fe;
+}
+
+.badge-muted {
+  background-color: var(--surface-3);
+  color: #e2ddf2;
+}
+
+.chip {
+  @apply inline-flex items-center rounded-full border px-3 py-1 text-[0.72rem] font-medium;
+  background-color: var(--surface-2);
+  color: #e3def4;
+}
+
+.nav-pill {
+  @apply inline-flex items-center rounded-full px-4 py-2 text-sm font-medium transition-all duration-200;
+  color: var(--muted);
+}
+
+.nav-pill:hover {
+  color: var(--text);
+}
+
+.nav-pill-active {
+  background-color: var(--accent);
+  color: var(--text);
+}
+
+.section-panel {
+  @apply rounded-[2rem] border p-6 sm:p-8;
+  background-color: var(--surface);
+}
+
+.panel-purple {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+.eyebrow {
+  @apply text-[0.7rem] font-semibold uppercase tracking-[0.28em];
+  color: #d6cbf7;
+}
+
+.select-field {
+  @apply w-full rounded-2xl border px-3 py-2 text-sm outline-none transition-all duration-200;
+  background-color: var(--surface-2);
+  color: var(--text);
+}
+
+.select-field:focus {
+  background-color: var(--surface-3);
+  box-shadow: 0 0 0 1px var(--accent-soft);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.island-shell {
+  @apply inline-flex items-center gap-2 rounded-full border px-2 py-2;
+  background-color: rgba(27, 24, 34, 0.94);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.32);
+}
+
+@media (max-width: 640px) {
+  .section-panel {
+    @apply rounded-[1.6rem] px-5 py-6;
+  }
+}
+
+/* Ingest status: smooth entrance without fighting GSAP Reveal */
+@keyframes ingest-status-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ingest-status-enter {
+  animation: ingest-status-in 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.btn-primary:disabled {
+  cursor: not-allowed;
+  opacity: 0.82;
+  transform: none;
+}
+
+/* Dashboard risk register: vertical news-style ticker */
+@keyframes risk-register-ticker {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, -50%, 0);
+  }
+}
+
+.risk-register-ticker-viewport {
+  height: 13.5rem;
+  overflow: hidden;
+  border-radius: 1.1rem;
+  border: 1px solid rgba(167, 139, 250, 0.15);
+  background-color: rgba(36, 31, 45, 0.4);
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    black 10%,
+    black 90%,
+    transparent 100%
+  );
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    black 10%,
+    black 90%,
+    transparent 100%
+  );
+}
+
+.risk-register-ticker-track {
+  width: 100%;
+  animation-name: risk-register-ticker;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+
+.risk-register-ticker-viewport:hover .risk-register-ticker-track,
+.risk-register-ticker-viewport:focus-within .risk-register-ticker-track {
+  animation-play-state: paused;
+}
+
+.risk-register-ticker-static {
+  height: 13.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .risk-register-ticker-track {
+    animation: none;
+  }
+}
+
+/* Gap Analysis page — status badges */
+.gap-badge-compliant {
+  background-color: rgba(52, 211, 153, 0.18);
+  color: #6ee7b7;
+}
+
+.gap-badge-partial {
+  background-color: rgba(250, 204, 21, 0.18);
+  color: #fde68a;
+}
+
+.gap-badge-non-compliant {
+  background-color: rgba(248, 113, 113, 0.18);
+  color: #fca5a5;
+}
+
+/* Methodology page — process step connectors */
+.process-step {
+  position: relative;
+}

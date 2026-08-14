@@ -1,0 +1,128 @@
+[
+  {
+    "source": "RBI",
+    "title": "Master Direction on Know Your Customer (KYC) — 2026 Amendment",
+    "url": "https://www.rbi.org.in/mock/kyc-2026-amendment",
+    "excerpt": "RBI issues updated Master Direction on KYC, requiring all REs to implement video-based customer identification (V-CIP) for new accounts within 60 days. Enhanced due diligence required for politically exposed persons and high-risk customers.",
+    "days_ago": 2
+  },
+  {
+    "source": "RBI",
+    "title": "Guidelines on Default Loss Guarantee (DLG) in Digital Lending",
+    "url": "https://www.rbi.org.in/mock/dlg-digital-lending",
+    "excerpt": "RBI permits regulated entities to enter DLG arrangements subject to a 5% cap of outstanding loan portfolio. NBFCs must disclose DLG terms to borrowers and maintain capital buffers accordingly.",
+    "days_ago": 5
+  },
+  {
+    "source": "RBI",
+    "title": "Framework for Compromise Settlements and Technical Write-offs",
+    "url": "https://www.rbi.org.in/mock/compromise-settlements",
+    "excerpt": "Standardized framework permitting banks to undertake compromise settlements for wilful defaulters subject to board-approved policy and a 12-month cooling-off period before re-lending.",
+    "days_ago": 9
+  },
+  {
+    "source": "RBI",
+    "title": "Master Direction — Payment Aggregators (PA) and Payment Gateways (PG)",
+    "url": "https://www.rbi.org.in/mock/pa-pg-master-direction",
+    "excerpt": "Fintech payment aggregators must maintain nodal account segregation, real-time MIS to sponsor banks, and annual IT audit for PA/PG infrastructure. Cross-border collections require prior RBI approval.",
+    "days_ago": 3
+  },
+  {
+    "source": "RBI",
+    "title": "Digital Lending: Conduct of Lending Service Providers (LSPs) and Due Diligence",
+    "url": "https://www.rbi.org.in/mock/digital-lending-lsp",
+    "excerpt": "Regulated entities must publish key fact statements, prohibit automatic credit limit increases without explicit consent, and ensure LSPs do not access mobile contacts or storage beyond declared purpose.",
+    "days_ago": 1
+  },
+  {
+    "source": "RBI",
+    "title": "Guidelines on Outsourcing of IT Services by Regulated Entities (Cloud & SaaS)",
+    "url": "https://www.rbi.org.in/mock/it-outsourcing-cloud",
+    "excerpt": "Material outsourcing to cloud and SaaS requires board-approved policy, sub-contractor due diligence, data residency mapping, and exit/DR drills at least annually for fintech-critical workloads.",
+    "days_ago": 7
+  },
+  {
+    "source": "RBI",
+    "title": "Prepaid Payment Instruments (PPI) — Full KYC Wallets and Interoperability",
+    "url": "https://www.rbi.org.in/mock/ppi-full-kyc-interop",
+    "excerpt": "Non-bank PPI issuers must complete full-KYC migration timelines for closed-loop migration, cap outstanding balances per tier, and report fraud incidents to RBI within 24 hours.",
+    "days_ago": 4
+  },
+  {
+    "source": "RBI",
+    "title": "Co-lending by Banks and NBFCs to Priority Sector — Fintech Partner Disclosures",
+    "url": "https://www.rbi.org.in/mock/co-lending-fintech-disclosure",
+    "excerpt": "Banks originating co-lending with NBFC/fintech partners must disclose blended APR, grievance escalation matrix, and ensure 80:20 funding share compliance in reporting to CRILC.",
+    "days_ago": 6
+  },
+  {
+    "source": "RBI",
+    "title": "Buy Now Pay Later (BNPL) on Card Networks — Prudential Norms for REs",
+    "url": "https://www.rbi.org.in/mock/bnpl-card-networks",
+    "excerpt": "BNPL products routed through card networks must treat limits as sanctioned credit, apply cooling-off for roll-overs, and restrict marketing to eligible customers per RE board-approved policy.",
+    "days_ago": 8
+  },
+  {
+    "source": "RBI",
+    "title": "Account Aggregator Framework — Consent Artefacts and Data Fiduciary Duties",
+    "url": "https://www.rbi.org.in/mock/account-aggregator-consent",
+    "excerpt": "FIPs and FIUs must honour FIP-approved consent scopes, retain audit trails for 8 years, and suspend data pulls on customer revocation within one business day.",
+    "days_ago": 11
+  },
+  {
+    "source": "SEBI",
+    "title": "Enhanced Disclosure Requirements for Foreign Portfolio Investors",
+    "url": "https://www.sebi.gov.in/mock/fpi-enhanced-disclosure",
+    "excerpt": "SEBI mandates granular look-through disclosure for FPIs holding >50% of Indian equity in a single corporate group or with AUM > INR 25,000 cr. Non-compliance triggers forced liquidation within 180 days.",
+    "days_ago": 1
+  },
+  {
+    "source": "SEBI",
+    "title": "Mutual Fund Lite Regulations for Passive Schemes",
+    "url": "https://www.sebi.gov.in/mock/mf-lite-regulations",
+    "excerpt": "Lighter-touch regime for AMCs running only passive (index-tracking) schemes. Lower net-worth requirement of INR 35 cr and simplified compliance officer requirements.",
+    "days_ago": 6
+  },
+  {
+    "source": "SEBI",
+    "title": "Timelines for Settlement of Running Account Funds",
+    "url": "https://www.sebi.gov.in/mock/running-account-settlement",
+    "excerpt": "Stock brokers required to settle running account funds of clients on the first Friday of every quarter. Violations attract monetary penalty of INR 30 lakh per instance.",
+    "days_ago": 12
+  },
+  {
+    "source": "SEBI",
+    "title": "Investment Advisers (IA) — Suitability and Algorithmic Advisory for Retail",
+    "url": "https://www.sebi.gov.in/mock/ia-robo-advisory-suitability",
+    "excerpt": "SEBI-registered IAs offering algo or robo-advisory must document risk profiling, maintain versioned model cards, and obtain annual validation of back-tests from a qualified internal function.",
+    "days_ago": 2
+  },
+  {
+    "source": "SEBI",
+    "title": "Crowdfunding through Online Platforms — Intermediary Obligations",
+    "url": "https://www.sebi.gov.in/mock/crowdfunding-platform-obligations",
+    "excerpt": "Crowdfunding platforms must perform issuer due diligence, cap retail participation per issue, escrow collections through SEBI-designated banks, and publish default statistics quarterly.",
+    "days_ago": 5
+  },
+  {
+    "source": "SEBI",
+    "title": "Alternative Investment Funds (AIF) — Exposure to Fintech and NBFC Co-investments",
+    "url": "https://www.sebi.gov.in/mock/aif-fintech-co-invest",
+    "excerpt": "Category II AIFs co-investing with NBFC originators must disclose conflicted transactions, limit single-name concentration, and file quarterly stress metrics with custodian.",
+    "days_ago": 9
+  },
+  {
+    "source": "SEBI",
+    "title": "Stock Brokers — Algorithmic Trading and Co-location for Retail DMA",
+    "url": "https://www.sebi.gov.in/mock/brokers-algo-trading-dma",
+    "excerpt": "Brokers offering DMA and sponsored algos must maintain kill-switches, clock synchronisation with exchange, and incident reporting within 30 minutes for material disruptions.",
+    "days_ago": 3
+  },
+  {
+    "source": "SEBI",
+    "title": "Custodian Requirements for Digital Asset–linked Structured Products (Offshore)",
+    "url": "https://www.sebi.gov.in/mock/custodian-digital-linked-products",
+    "excerpt": "Where offshore wrappers reference India-listed underlyings, custodians must confirm beneficial ownership chains, freeze instructions on SEBI alerts, and reconcile positions T+1.",
+    "days_ago": 10
+  }
+]

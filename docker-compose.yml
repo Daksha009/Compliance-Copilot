@@ -1,0 +1,19 @@
+# Local-dev Postgres only. The Go backend and Next.js app run on the host
+# for faster iteration, but you can easily add services here later.
+# Host port 5433 avoids clashing with a local Postgres install on 5432.
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: cc_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: copilot
+      POSTGRES_PASSWORD: copilot
+      POSTGRES_DB: compliance_copilot
+    ports:
+      - "5433:5432"
+    volumes:
+      - cc_pg_data:/var/lib/postgresql/data
+
+volumes:
+  cc_pg_data:

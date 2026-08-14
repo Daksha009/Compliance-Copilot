@@ -1,0 +1,24 @@
+# Go
+/backend/bin
+*.exe
+*.test
+*.out
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Node / Next
+node_modules/
+.next/
+out/
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Logs
+*.log
